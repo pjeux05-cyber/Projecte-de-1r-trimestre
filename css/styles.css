@@ -21,7 +21,7 @@ body {
     line-height: 1.6;
 }
 
-/* Capçalera */
+
 header {
     background: linear-gradient(135deg, var(--ink), var(--panel));
     position: sticky;
@@ -66,7 +66,7 @@ nav a:hover {
     color: #fff;
 }
 
-/* Contingut */
+
 .contingut {
     max-width: 1100px;
     margin: 40px auto;
@@ -87,7 +87,7 @@ h2 {
     margin-top: 0;
 }
 
-/* Hero */
+
 .hero {
     background: linear-gradient(120deg, var(--primary-dark), var(--primary) 55%, var(--accent));
     color: #fff;
@@ -122,7 +122,7 @@ h2 {
     font-weight: 700;
 }
 
-/* Graella de targetes */
+
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -205,7 +205,7 @@ h2 {
 
 .boto:hover { opacity: 0.88; }
 
-/* Cistell */
+
 .resum {
     margin-top: 32px;
     background: var(--panel);
@@ -225,7 +225,7 @@ h2 {
     color: var(--accent);
 }
 
-/* Formulari */
+
 form {
     max-width: 720px;
 }
@@ -311,7 +311,7 @@ form button {
     cursor: pointer;
 }
 
-/* Peu */
+
 footer {
     background: var(--ink);
     color: #94a3b8;
