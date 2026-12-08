@@ -1,0 +1,322 @@
+:root {
+    --ink: #0f172a;
+    --panel: #1e293b;
+    --muted: #64748b;
+    --primary: #6366f1;
+    --primary-dark: #4f46e5;
+    --accent: #22d3ee;
+    --price: #f43f5e;
+    --ok: #10b981;
+    --bg: #f8fafc;
+    --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+}
+
+/* Capçalera */
+header {
+    background: linear-gradient(135deg, var(--ink), var(--panel));
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+
+.logo {
+    padding: 18px 28px 6px;
+    font-size: 1.8em;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: #fff;
+}
+
+.logo span {
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 6px 20px 14px;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.2s, color 0.2s;
+}
+
+nav a:hover {
+    background: rgba(99, 102, 241, 0.25);
+    color: #fff;
+}
+
+/* Contingut */
+.contingut {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 2.2em;
+    margin-bottom: 4px;
+}
+
+h2 {
+    margin-top: 40px;
+}
+
+.subtitol {
+    color: var(--muted);
+    margin-top: 0;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(120deg, var(--primary-dark), var(--primary) 55%, var(--accent));
+    color: #fff;
+    padding: 56px 40px;
+    border-radius: var(--radius);
+    box-shadow: 0 12px 30px rgba(79, 70, 229, 0.3);
+}
+
+.hero h1 {
+    font-size: 2.6em;
+    margin: 16px 0 8px;
+}
+
+.etiqueta {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 4px 14px;
+    border-radius: 999px;
+    font-size: 0.85em;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.envio {
+    display: inline-block;
+    margin: 24px 0 0;
+    padding: 10px 18px;
+    background: #ecfdf5;
+    color: var(--ok);
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+/* Graella de targetes */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.targeta {
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.targeta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.14);
+}
+
+.imatge {
+    height: 150px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #e0e7ff, #cffafe);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4em;
+    font-weight: 800;
+    color: var(--primary-dark);
+    margin-bottom: 14px;
+}
+
+.marca {
+    color: var(--muted);
+    font-size: 0.85em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.targeta h3 {
+    margin: 4px 0 10px;
+    font-size: 1.05em;
+    line-height: 1.35;
+}
+
+.stock {
+    align-self: flex-start;
+    background: #d1fae5;
+    color: #065f46;
+    font-size: 0.8em;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+}
+
+.preu {
+    color: var(--price);
+    font-weight: 800;
+    font-size: 1.4em;
+    margin: auto 0 12px;
+}
+
+.boto {
+    display: inline-block;
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    color: #fff;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.boto:hover { opacity: 0.88; }
+
+/* Cistell */
+.resum {
+    margin-top: 32px;
+    background: var(--panel);
+    color: #fff;
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.total {
+    font-size: 1.6em;
+    font-weight: 800;
+    color: var(--accent);
+}
+
+/* Formulari */
+form {
+    max-width: 720px;
+}
+
+fieldset {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid var(--primary);
+    border-radius: var(--radius);
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+legend {
+    color: var(--primary-dark);
+    font-weight: 800;
+    font-size: 1.2em;
+    padding: 0 10px;
+}
+
+form label {
+    display: block;
+    font-weight: 600;
+    margin-top: 14px;
+    color: var(--panel);
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 11px 12px;
+    margin-top: 6px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 1em;
+    font-family: inherit;
+    background: #f8fafc;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+form input[type="radio"],
+form input[type="checkbox"] {
+    accent-color: var(--primary);
+}
+
+.politica {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0 20px;
+}
+
+.politica label {
+    margin: 0;
+    font-weight: 400;
+}
+
+form button {
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    color: #fff;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+/* Peu */
+footer {
+    background: var(--ink);
+    color: #94a3b8;
+    text-align: center;
+    padding: 28px 20px;
+    font-size: 0.9em;
+    margin-top: 60px;
+}
